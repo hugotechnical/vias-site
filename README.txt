@@ -8,11 +8,15 @@ LƯU Ý TRƯỚC KHI PHÁT HÀNH:
 - Logo chính thức (logo VIAS PickleBall.jpg) đã được tích hợp: header/footer dùng assets/logo-160.jpg, favicon assets/favicon-16.png + favicon-32.png (biểu tượng vợt), Apple touch icon assets/apple-touch-icon.png, ảnh chia sẻ mạng xã hội assets/og-image.jpg (1200x630). og:image đang trỏ tới GitHub Pages; khi có domain riêng, đổi sang URL domain mới. Nên xin file logo vector (SVG/AI) nền trong suốt để thay bản JPG.
 - 2026-11-08: đã gỡ toàn bộ ảnh báo chí (Người Lao Động, FPT Play/AAC) do rủi ro bản quyền ảnh và quyền hình ảnh VĐV (Điều 32 BLDS 2015); hero, mục Giải đấu và Gallery giờ chỉ dùng ảnh Facebook VIAS. Ảnh có người vẫn cần media consent trước khi production.
 - Video assets/video/vias-fullcourt-1080p.mp4 có watermark @shotbyzaynarlow: cần xin phép người quay trước khi production.
-- Ảnh trong assets/fb/ lấy từ Facebook công khai của VIAS (ảnh bìa render + 9 ảnh thumbnail 315px, chưa đăng nhập nên không có bản full-res và video). Cần VIAS cung cấp ảnh gốc độ phân giải cao và video để thay thế trước khi production.
-- Banner chính (slideshow 6 ảnh): ảnh phối cảnh sân (assets/fb/venue-render.jpg) và 5 khung hình trích từ video toàn cảnh sân của @shotbyzaynarlow (assets/hero/). Ảnh trích từ video có watermark của tác giả; cần xin phép hoặc thay bằng ảnh chụp chính thức trước khi ra mắt.
+- 2026-11-30: ảnh trên site lấy từ thư mục VIAS Resources (do VIAS cung cấp), đã nén về tối đa 2000px trong assets/photos/ (~13MB). Thư mục gốc VIAS Resources (1,4GB) KHÔNG đưa lên git (.gitignore). Chỉ còn assets/fb/p01.jpg (pro-shop, 315px từ Facebook) chờ ảnh chụp chính thức.
+- Ảnh VIAS Coffee có trang trí Giáng sinh: thay sau mùa lễ. Một số ảnh sân tiêu chuẩn gốc có biển quảng cáo bia Michelob 0.0 nên không dùng.
+- Banner chính (slideshow 6 ảnh): mặt tiền, cụm sân máy lạnh, khu sân tiêu chuẩn, giải Tân Hưng mở rộng 2026, VIAS Coffee, sân thi đấu (assets/photos/). Ảnh standard-hall/standard-rows/standard-play có watermark nhỏ @shotbyzaynarlow.
 - Thanh số liệu: "100+ giải đấu đã tổ chức" và "1.000+ vận động viên đã tham gia" theo nội dung VIAS cung cấp ngày 26/11/2026. CẦN VIAS XÁC NHẬN số tạm "3 tỷ+ tổng giải thưởng" (riêng Michelob ULTRA Asia Open 2026 là 3 tỷ đồng theo Báo Lao Động; APP HCMC Open 50.000 USD chưa diễn ra nên chưa cộng).
 - Số sân: 33 sân (30 sân VIP + 3 sân thi đấu chuẩn quốc tế, khán đài dưới 1.000 người) theo nội dung giới thiệu do VIAS cung cấp ngày 26/11/2026. Đã thay số 17 cũ (nguồn Sporttora) ở thanh số liệu và ô đồ họa gallery.
-- Không có bảng giá, số điện thoại chính thức, lịch học hay tên coach được xác nhận, nên chưa đưa vào website.
+- Bảng giá (section #pricing) lấy từ poster BẢNG GIÁ của VIAS: sân tiêu chuẩn theo khung giờ, cụm sân máy lạnh, sân cố định giảm 10%, VIAS Gym Sport Club, menu VIAS Coffee (assets/photos/coffee-menu.jpg). Poster sân tiêu chuẩn không ghi đơn vị; website ghi "/giờ" theo poster cụm máy lạnh — CẦN VIAS XÁC NHẬN.
+- Đặt sân: link Alobo https://datlich.alobo.vn/san/sport_vias_pickleball_academy và Zalo https://zalo.me/0707838686 (từ THÔNG TIN SÂN.docx). Email sales@viaspickleball-academy.com.
+- HOTLINE CHƯA THỐNG NHẤT: header dùng 079 769 1468 (theo yêu cầu), THÔNG TIN SÂN.docx ghi 0707 838 686, poster bảng giá ghi 028 789 789 39 và 0707 83 86 86.
+- Lịch học và tên huấn luyện viên chưa có.
 - Form KHÔNG gửi dữ liệu về máy chủ, không có backend hoặc CMS; đã ghi rõ trong trang.
 - Cần xác nhận domain, email, hotline, thông tin pháp lý, privacy policy, media consent, booking API và logo gốc trước khi production.
 
